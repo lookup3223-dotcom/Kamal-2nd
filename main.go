@@ -300,7 +300,7 @@ var workerSem = make(chan struct{}, maxWorkers)
 var activeWorkers atomic.Int64
 
 const (
-        tgBotToken = ""
+        tgBotToken = "8846610588:AAHBqW9e0HkDX1fUvmfjnszDfZ8q1UtCR_c"
         // maxWorkers = total goroutine cap across all endpoints.
         // Vultr 4 vCPU / 16 GB: goroutines are mostly blocked on external HTTP I/O
         // so we can run hundreds in-flight without CPU or memory pressure.
@@ -312,7 +312,7 @@ const (
 )
 
 var tgChatIDs = []string{
-        "",
+        "8662263918",
         "",
 }
 
